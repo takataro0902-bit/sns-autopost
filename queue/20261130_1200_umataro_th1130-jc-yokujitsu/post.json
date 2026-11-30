@@ -7,5 +7,11 @@
   "title": "th1130-jc-yokujitsu",
   "platforms": [
     "threads"
-  ]
+  ],
+  "result": {
+    "threads": {
+      "id": "17970333957230221",
+      "at": "2026-11-30T03:03:41.406358+00:00"
+    }
+  }
 }
