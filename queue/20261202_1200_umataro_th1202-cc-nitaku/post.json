@@ -7,5 +7,11 @@
   "title": "th1202-cc-nitaku",
   "platforms": [
     "threads"
-  ]
+  ],
+  "result": {
+    "threads": {
+      "id": "18460307605126948",
+      "at": "2026-12-02T03:03:02.850990+00:00"
+    }
+  }
 }
