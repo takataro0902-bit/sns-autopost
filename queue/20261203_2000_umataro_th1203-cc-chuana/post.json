@@ -9,5 +9,11 @@
   "title": "th1203-cc-chuana",
   "platforms": [
     "threads"
-  ]
+  ],
+  "result": {
+    "threads": {
+      "id": "18115232582127466",
+      "at": "2026-12-03T11:04:09.763230+00:00"
+    }
+  }
 }
