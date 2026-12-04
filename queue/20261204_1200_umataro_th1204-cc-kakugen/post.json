@@ -9,5 +9,11 @@
   "title": "th1204-cc-kakugen",
   "platforms": [
     "threads"
-  ]
+  ],
+  "result": {
+    "threads": {
+      "id": "18122754593060793",
+      "at": "2026-12-04T03:03:22.930374+00:00"
+    }
+  }
 }
