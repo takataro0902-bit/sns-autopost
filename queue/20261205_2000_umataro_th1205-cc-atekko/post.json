@@ -7,5 +7,11 @@
   "title": "th1205-cc-atekko",
   "platforms": [
     "threads"
-  ]
+  ],
+  "result": {
+    "threads": {
+      "id": "18104110139554185",
+      "at": "2026-12-05T11:03:37.749137+00:00"
+    }
+  }
 }
