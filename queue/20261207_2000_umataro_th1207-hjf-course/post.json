@@ -9,5 +9,11 @@
   "title": "th1207-hjf-course",
   "platforms": [
     "threads"
-  ]
+  ],
+  "result": {
+    "threads": {
+      "id": "18142258747650848",
+      "at": "2026-12-07T11:03:48.133491+00:00"
+    }
+  }
 }
