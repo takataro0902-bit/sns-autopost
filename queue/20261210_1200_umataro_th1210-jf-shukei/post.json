@@ -7,5 +7,11 @@
   "title": "th1210-jf-shukei",
   "platforms": [
     "threads"
-  ]
+  ],
+  "result": {
+    "threads": {
+      "id": "17957521650336205",
+      "at": "2026-12-10T03:03:24.692117+00:00"
+    }
+  }
 }
