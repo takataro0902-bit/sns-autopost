@@ -9,5 +9,11 @@
   "title": "th1211-jf-kakugen",
   "platforms": [
     "threads"
-  ]
+  ],
+  "result": {
+    "threads": {
+      "id": "18275440606306080",
+      "at": "2026-12-11T03:03:35.247946+00:00"
+    }
+  }
 }
