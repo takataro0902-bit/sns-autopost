@@ -7,5 +7,11 @@
   "title": "th1214-jf-yokujitsu",
   "platforms": [
     "threads"
-  ]
+  ],
+  "result": {
+    "threads": {
+      "id": "18448858453183240",
+      "at": "2026-12-14T03:03:33.834654+00:00"
+    }
+  }
 }
