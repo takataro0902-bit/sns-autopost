@@ -9,5 +9,11 @@
   "title": "th1214-afs-course",
   "platforms": [
     "threads"
-  ]
+  ],
+  "result": {
+    "threads": {
+      "id": "18503885131104200",
+      "at": "2026-12-14T11:03:22.304001+00:00"
+    }
+  }
 }
