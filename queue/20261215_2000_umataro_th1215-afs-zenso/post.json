@@ -9,5 +9,11 @@
   "title": "th1215-afs-zenso",
   "platforms": [
     "threads"
-  ]
+  ],
+  "result": {
+    "threads": {
+      "id": "18138304582803809",
+      "at": "2026-12-15T11:03:17.931281+00:00"
+    }
+  }
 }
