@@ -7,5 +7,11 @@
   "title": "th1215-afs-lemaire",
   "platforms": [
     "threads"
-  ]
+  ],
+  "result": {
+    "threads": {
+      "id": "18055428887819395",
+      "at": "2026-12-15T03:03:23.120645+00:00"
+    }
+  }
 }
