@@ -7,5 +7,11 @@
   "title": "th1216-afs-nitaku",
   "platforms": [
     "threads"
-  ]
+  ],
+  "result": {
+    "threads": {
+      "id": "17909072265606309",
+      "at": "2026-12-16T03:03:22.213949+00:00"
+    }
+  }
 }
