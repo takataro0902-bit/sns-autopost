@@ -10,8 +10,8 @@
   ],
   "result": {
     "threads": {
-      "attempts": 1,
-      "error": "HTTP 400 https://graph.threads.net/v1.0/me/threads_publish: {\"error\":{\"message\":\"The requested resource does not exist\",\"code\":24,\"type\":\"OAuthException\",\"error_subcode\":4279009,\"is_transient\":false,\"error_user_msg\":\"The media with id 17998563378118500 cannot be found.\",\"error_user_title\":\"Media Not Found\",\"fbtrace_id\":\"AV5XWzgIyQwgQO4NUVkZeTQ\"}}"
+      "id": "17870989545677328",
+      "at": "2026-12-17T03:06:09.301305+00:00"
     }
   }
 }
