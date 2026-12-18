@@ -9,5 +9,11 @@
   "title": "th1218-afs-kakugen",
   "platforms": [
     "threads"
-  ]
+  ],
+  "result": {
+    "threads": {
+      "id": "18082497302742708",
+      "at": "2026-12-18T03:03:21.742139+00:00"
+    }
+  }
 }
