@@ -7,5 +7,11 @@
   "title": "th1219-afs-atekko",
   "platforms": [
     "threads"
-  ]
+  ],
+  "result": {
+    "threads": {
+      "id": "18235381294335268",
+      "at": "2026-12-19T11:03:47.750680+00:00"
+    }
+  }
 }
