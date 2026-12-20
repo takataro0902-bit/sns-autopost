@@ -7,5 +7,11 @@
   "title": "th1220-afs-kotaeawase",
   "platforms": [
     "threads"
-  ]
+  ],
+  "result": {
+    "threads": {
+      "id": "17868638592693048",
+      "at": "2026-12-20T12:53:51.105819+00:00"
+    }
+  }
 }
