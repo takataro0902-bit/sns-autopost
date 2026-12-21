@@ -7,5 +7,11 @@
   "title": "th1221-afs-yokujitsu",
   "platforms": [
     "threads"
-  ]
+  ],
+  "result": {
+    "threads": {
+      "id": "18137289628797737",
+      "at": "2026-12-21T03:03:18.747957+00:00"
+    }
+  }
 }

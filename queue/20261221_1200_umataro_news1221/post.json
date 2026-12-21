@@ -8,5 +8,11 @@
   "platforms": [
     "discord"
   ],
-  "discord_channel": "news"
+  "discord_channel": "news",
+  "result": {
+    "discord": {
+      "id": "1584405714237915218",
+      "at": "2026-12-21T03:02:39.591850+00:00"
+    }
+  }
 }
