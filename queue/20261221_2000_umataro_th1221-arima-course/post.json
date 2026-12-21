@@ -9,5 +9,11 @@
   "title": "th1221-arima-course",
   "platforms": [
     "threads"
-  ]
+  ],
+  "result": {
+    "threads": {
+      "id": "18512991664102664",
+      "at": "2026-12-21T11:03:51.066676+00:00"
+    }
+  }
 }
