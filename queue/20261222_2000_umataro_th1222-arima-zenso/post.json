@@ -9,5 +9,11 @@
   "title": "th1222-arima-zenso",
   "platforms": [
     "threads"
-  ]
+  ],
+  "result": {
+    "threads": {
+      "id": "18574138798076780",
+      "at": "2026-12-22T11:03:21.949426+00:00"
+    }
+  }
 }
