@@ -7,5 +7,11 @@
   "title": "th1222-arima-robchen",
   "platforms": [
     "threads"
-  ]
+  ],
+  "result": {
+    "threads": {
+      "id": "18005321868042347",
+      "at": "2026-12-22T03:03:17.366333+00:00"
+    }
+  }
 }
