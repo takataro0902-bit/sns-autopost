@@ -9,5 +9,11 @@
   "title": "th1223-arima-pace",
   "platforms": [
     "threads"
-  ]
+  ],
+  "result": {
+    "threads": {
+      "id": "18113295881220322",
+      "at": "2026-12-23T11:03:29.641737+00:00"
+    }
+  }
 }
