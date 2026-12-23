@@ -7,5 +7,11 @@
   "title": "th1223-arima-santaku",
   "platforms": [
     "threads"
-  ]
+  ],
+  "result": {
+    "threads": {
+      "id": "18138479356814492",
+      "at": "2026-12-23T03:03:23.001406+00:00"
+    }
+  }
 }
