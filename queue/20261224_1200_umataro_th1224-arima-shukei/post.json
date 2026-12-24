@@ -7,5 +7,11 @@
   "title": "th1224-arima-shukei",
   "platforms": [
     "threads"
-  ]
+  ],
+  "result": {
+    "threads": {
+      "id": "18085409870755716",
+      "at": "2026-12-24T03:03:38.463150+00:00"
+    }
+  }
 }
