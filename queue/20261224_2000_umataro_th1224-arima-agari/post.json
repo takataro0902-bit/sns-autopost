@@ -9,5 +9,11 @@
   "title": "th1224-arima-agari",
   "platforms": [
     "threads"
-  ]
+  ],
+  "result": {
+    "threads": {
+      "id": "18133242440007818",
+      "at": "2026-12-24T11:03:16.826320+00:00"
+    }
+  }
 }
