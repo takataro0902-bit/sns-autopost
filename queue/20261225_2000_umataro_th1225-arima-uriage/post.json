@@ -9,5 +9,11 @@
   "title": "th1225-arima-uriage",
   "platforms": [
     "threads"
-  ]
+  ],
+  "result": {
+    "threads": {
+      "id": "18122312645556735",
+      "at": "2026-12-25T11:03:37.338585+00:00"
+    }
+  }
 }
