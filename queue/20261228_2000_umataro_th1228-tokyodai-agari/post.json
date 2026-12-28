@@ -9,5 +9,11 @@
   "title": "th1228-tokyodai-agari",
   "platforms": [
     "threads"
-  ]
+  ],
+  "result": {
+    "threads": {
+      "id": "18023508332958563",
+      "at": "2026-12-28T11:03:27.262192+00:00"
+    }
+  }
 }
