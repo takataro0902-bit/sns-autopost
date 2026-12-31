@@ -9,5 +9,11 @@
   "title": "th1231-kyoto-kimpai",
   "platforms": [
     "threads"
-  ]
+  ],
+  "result": {
+    "threads": {
+      "id": "17987698943935521",
+      "at": "2026-12-31T11:03:20.460743+00:00"
+    }
+  }
 }
