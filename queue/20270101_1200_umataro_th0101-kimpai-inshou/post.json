@@ -9,5 +9,11 @@
   "title": "th0101-kimpai-inshou",
   "platforms": [
     "threads"
-  ]
+  ],
+  "result": {
+    "threads": {
+      "id": "18114211814208735",
+      "at": "2027-01-01T03:03:42.803420+00:00"
+    }
+  }
 }
