@@ -9,5 +9,11 @@
   "title": "th0101-arima-kimpai",
   "platforms": [
     "threads"
-  ]
+  ],
+  "result": {
+    "threads": {
+      "id": "18188995054425647",
+      "at": "2027-01-01T11:03:14.389277+00:00"
+    }
+  }
 }
