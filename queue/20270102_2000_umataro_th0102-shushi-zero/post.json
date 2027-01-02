@@ -7,5 +7,11 @@
   "title": "th0102-shushi-zero",
   "platforms": [
     "threads"
-  ]
+  ],
+  "result": {
+    "threads": {
+      "id": "18664199659034664",
+      "at": "2027-01-02T11:03:49.366092+00:00"
+    }
+  }
 }
